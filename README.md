@@ -75,3 +75,37 @@ Additional results:
 - `plots/gpu_occupancy.png`
 
 All experiments use controlled synthetic data. No real credentials are processed or recovered. Parallel numerical benchmarks characterize computational scaling independently of cryptographic latency.
+
+## Final Cryptographic and Hardware Profiling Extension
+
+The final implementation includes additional cryptographic experiments and empirical GPU profiling to strengthen the relationship between cryptographic workloads and high-performance computing.
+
+### Parallel Cryptographic Benchmark
+
+SHA-256 integrity hashing was implemented using OpenSSL and OpenMP. A fixed 256 MiB synthetic dataset was partitioned into 64 independent 4 MiB blocks. Experiments were conducted using 1, 2, 4, 8, and 16 threads, with three trials per configuration.
+
+The eight-thread configuration achieved:
+
+- Speedup: 7.36×
+- Parallel efficiency: 92.02%
+- Median execution time: 18.54 ms
+- Data throughput: 13,804.64 MiB/s
+- Correctness: All 15 experimental runs passed digest verification.
+
+### Cryptographic Validation
+
+SHA-256, PBKDF2-HMAC-SHA256, and scrypt were validated against known public test vectors. All three algorithms produced the expected outputs.
+
+### Empirical GPU Profiling
+
+NVIDIA Nsight Compute was used to measure hardware performance counters on the RTX 3060 Laptop GPU.
+
+The highest achieved occupancy was 81.61% using 256 threads per block. Memory throughput reached 94.64% of peak, while compute throughput reached 17.92% of peak.
+
+### Scope and Limitations
+
+All experiments were conducted in a controlled environment using synthetic data and public test fixtures. No real credentials were processed or recovered.
+
+The OpenMP cryptographic benchmark evaluates large-buffer integrity hashing. CUDA and MPI experiments characterize numerical workloads. Direct parallel password-candidate evaluation and distributed password KDF execution were not implemented.
+
+Consequently, numerical acceleration and cryptographic performance are reported separately.
