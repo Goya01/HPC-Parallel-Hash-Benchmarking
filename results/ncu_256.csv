@@ -1,0 +1,34 @@
+==PROF== Target process 28855 terminated before first instrumented API call.
+==PROF== Connected to process 28839 (/usr/bin/python3.12)
+==PROF== Disconnected from process 28839
+"ID","Process ID","Process Name","Host Name","Kernel Name","Context","Stream","Block Size","Grid Size","Device","CC","Section Name","Metric Name","Metric Unit","Metric Value","Rule Name","Rule Type","Rule Description"
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","DRAM Frequency","cycle/second","6987448964.16",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","SM Frequency","cycle/second","1385875044.11",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","Elapsed Cycles","cycle","586592",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","Memory Throughput","%","94.43",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","DRAM Throughput","%","94.43",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","Duration","nsecond","423232",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","L1/TEX Cache Throughput","%","27.05",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","L2 Cache Throughput","%","31.51",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","SM Active Cycles","cycle","583995.33",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","GPU Speed Of Light Throughput","Compute (SM) Throughput","%","17.88",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","SpeedOfLight","","","","SOLBottleneck","INF","The kernel is utilizing greater than 80.0% of the available compute or memory performance of the device. To further improve performance, work will likely need to be shifted from the most utilized to another unit. Start by analyzing DRAM in the Memory Workload Analysis section."
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Block Size","","256",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Function Cache Configuration","","CachePreferNone",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Grid Size","","65536",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Registers Per Thread","register/thread","16",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Shared Memory Configuration Size","byte","8192",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Driver Shared Memory Per Block","byte/block","1024",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Dynamic Shared Memory Per Block","byte/block","0",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Static Shared Memory Per Block","byte/block","0",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Threads","thread","16777216",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Launch Statistics","Waves Per SM","","364.09",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","Block Limit SM","block","16",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","Block Limit Registers","block","16",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","Block Limit Shared Mem","block","8",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","Block Limit Warps","block","6",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","Theoretical Active Warps per SM","warp","48",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","Theoretical Occupancy","%","100",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","Achieved Occupancy","%","81.61",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","Achieved Active Warps Per SM","warp","39.17",
+"0","28839","python3.12","127.0.0.1","transform","1","7","(256, 1, 1)","(65536, 1, 1)","0","8.6","Occupancy","","","","Occupancy","WRN","This kernel's theoretical occupancy is not impacted by any block limit. The difference between calculated theoretical (100.0%) and measured achieved occupancy (81.6%) can be the result of warp scheduling overheads or workload imbalances during the kernel execution. Load imbalances can occur between warps within a block as well as across blocks of the same kernel. See the CUDA Best Practices Guide (https://docs.nvidia.com/cuda/cuda-c-best-practices-guide/index.html#occupancy) for more details on optimizing occupancy."

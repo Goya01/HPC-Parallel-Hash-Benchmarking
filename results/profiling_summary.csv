@@ -1,0 +1,5 @@
+block_size,theoretical_occupancy,achieved_occupancy,active_warps,memory_throughput,compute_throughput,registers_per_thread
+64,66.67,51.78,24.85,89.32,16.91,16
+128,100.0,77.49,37.19,94.64,17.92,16
+256,100.0,81.61,39.17,94.43,17.88,16
+512,100.0,72.65,34.87,93.35,17.67,16
