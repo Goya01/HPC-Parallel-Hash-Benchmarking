@@ -1,0 +1,5 @@
+block_size,resident_blocks_upper_bound,active_warps_upper_bound,max_warps,occupancy_upper_bound_percent
+64,16,32,48,66.66666666666667
+128,12,48,48,100.0
+256,6,48,48,100.0
+512,3,48,48,100.0

@@ -38,3 +38,40 @@ python plot_results.py
 
 ## Outputs
 `results/` contains `kdf_results.csv`, `parallel_results.csv`, `mpi_results.csv` and the original environment record. `plots/` contains generated figures. `plot_results.py` regenerates figures from CSVs without rerunning benchmarks. Speedup uses the matching single-worker baseline; efficiency is speedup divided by CPU threads or MPI ranks. Timing varies with hardware, scheduling and system load. Aggregate checksums do not prove elementwise correctness. The report is prepared separately.
+
+## Extended Experimental Analysis
+
+The project includes two additional analyses to characterize cryptographic computation and GPU architectural constraints.
+
+### Cryptographic Digest Comparison
+
+SHA-256 is evaluated using a fixed synthetic test fixture and compared against PBKDF2-HMAC-SHA256 and scrypt.
+
+```bash
+python src/digest_baseline.py
+```
+
+### GPU Occupancy Analysis
+
+The theoretical occupancy upper bound is calculated using the architectural limits of the NVIDIA RTX 3060 Laptop GPU.
+
+```bash
+python src/gpu_occupancy.py
+```
+
+This analysis represents a hardware-based upper bound rather than measured runtime occupancy.
+
+### Extended Visualizations
+
+```bash
+python plot_extended_results.py
+```
+
+Additional results:
+
+- `results/digest_baseline.csv`
+- `results/gpu_occupancy.csv`
+- `plots/cryptographic_comparison.png`
+- `plots/gpu_occupancy.png`
+
+All experiments use controlled synthetic data. No real credentials are processed or recovered. Parallel numerical benchmarks characterize computational scaling independently of cryptographic latency.
