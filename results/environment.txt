@@ -1,0 +1,28 @@
+
+Experimental Environment
+========================
+
+Operating System: Ubuntu 24.04 (WSL2)
+
+Hardware:
+CPU: AMD Ryzen 7 4800H
+Physical Cores: 8
+Logical CPUs: 16
+GPU: NVIDIA GeForce RTX 3060 Laptop
+GPU Memory: 6 GB
+
+Software:
+GNU C++: 13.3.0
+Open MPI: 4.1.6
+Python: 3.12.3
+CuPy: 14.2.0
+MPI4Py: 4.1.2
+NumPy: 2.5.5
+Matplotlib: 3.11.2
+CUDA Toolkit: 12.9
+
+Compiler Flags:
+-O3 -std=c++17 -fopenmp
+
+MPI Configuration:
+--bind-to none
